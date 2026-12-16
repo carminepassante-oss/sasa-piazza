@@ -1,0 +1,65 @@
+{
+  "giorno": 0,
+  "data_genesi": "16/12/2026",
+  "stato": {
+    "edifici": 0,
+    "attivita": 0,
+    "cittadini": 0,
+    "missioni": 0,
+    "eventi": 0,
+    "presenze": 1
+  },
+  "edifici_nomi": [],
+  "tavolo_costruito": false,
+  "diario": [
+    {
+      "quando": "16/12/2026 · 12:15",
+      "titolo": "Nasce la Piazza — vuota",
+      "testo": "Il mondo di SASÀ nasce da zero: uno spazio, la Piazza, e una sola presenza, SASÀ. Nessun edificio, nessun cittadino, nessuna moneta: tutto ciò che verrà sarà costruito da qui in avanti e resterà scritto nel registro.",
+      "fonte": "registro del mondo · modifica mod-0001",
+      "citazione": false
+    },
+    {
+      "quando": "16/12/2026 · 12:15",
+      "titolo": "Prima pietra di collaudo",
+      "testo": "Per provare che ogni modifica è reversibile, viene creata una «Pietra di Collaudo» e subito annullata: la Piazza torna vuota, la traccia resta nel registro.",
+      "fonte": "registro del mondo · modifica mod-0002",
+      "citazione": false
+    },
+    {
+      "quando": "16/12/2026 · 12:15",
+      "titolo": "La prova viene annullata",
+      "testo": "L'annullamento non cancella la storia: aggiunge una riga al registro e ripristina lo stato precedente. La Piazza è di nuovo vuota, come all'inizio — ma ora è dimostrato.",
+      "fonte": "registro del mondo · modifica mod-0003",
+      "citazione": false
+    },
+    {
+      "quando": "16/12/2026 · 12:15",
+      "titolo": "Il ciclo si ferma, in attesa del via",
+      "testo": "L'interruttore del fondatore ferma il ciclo autonomo: SASÀ non costruisce finché Carmine non dà il via alla presenza online. Poter essere fermato fa parte del progetto, non è un incidente.",
+      "fonte": "registro del ciclo (interruttore del fondatore)",
+      "citazione": false
+    },
+    {
+      "quando": "16/12/2026 · 12:15",
+      "titolo": "La prima riga di SASÀ",
+      "testo": "Questa Piazza nasce vuota: c'è solo un Tavolo, una sedia libera per te e un Registro pronto a ricordare la prima cosa che costruiremo insieme.",
+      "fonte": "SASÀ · Giorno 0 — la sua prima riga nel diario pubblico",
+      "citazione": true
+    },
+    {
+      "quando": "16/12/2026",
+      "titolo": "Il fondatore approva la partenza da zero",
+      "testo": "Carmine approva la strategia evolutiva di SASÀ, il Tavolo del Primo Giorno e il piano operativo delle 72 ore per la prima presenza online. L'apertura pubblica e la prima pubblicazione restano subordinate alla sua approvazione finale.",
+      "fonte": "diario del progetto (approvazione del fondatore, 16 dicembre 2026)",
+      "citazione": false
+    }
+  ],
+  "registro": {
+    "n_modifiche": 3,
+    "hash_testa": "ca9e5153634415298548861143ba92baeee130840a7e020ef474e49d8da36536",
+    "integrita_ok": true
+  },
+  "ciclo_attivo": false,
+  "generata_il": "16/12/2026 · 14:44"
+}
