@@ -12,6 +12,17 @@
   "edifici_nomi": [
     "Tavolo del Primo Giorno"
   ],
+  "missioni_nomi": [],
+  "scena": [
+    {
+      "genere": "edificio",
+      "nome": "Tavolo del Primo Giorno",
+      "tipo": "mercato",
+      "x": 0,
+      "y": 0,
+      "modifica": "mod-0004"
+    }
+  ],
   "tavolo_costruito": true,
   "diario": [
     {
@@ -19,63 +30,72 @@
       "titolo": "Nasce la Piazza — vuota",
       "testo": "Il mondo di SASÀ nasce da zero: uno spazio, la Piazza, e una sola presenza, SASÀ. Nessun edificio, nessun cittadino, nessuna moneta: tutto ciò che verrà sarà costruito da qui in avanti e resterà scritto nel registro.",
       "fonte": "registro del mondo · modifica mod-0001",
-      "citazione": false
+      "citazione": false,
+      "ancora": "voce-mod-0001"
     },
     {
       "quando": "16/12/2026 · 12:15",
       "titolo": "Prima pietra di collaudo",
       "testo": "Per provare che ogni modifica è reversibile, viene creata una «Pietra di Collaudo» e subito annullata: la Piazza torna vuota, la traccia resta nel registro.",
       "fonte": "registro del mondo · modifica mod-0002",
-      "citazione": false
+      "citazione": false,
+      "ancora": "voce-mod-0002"
     },
     {
       "quando": "16/12/2026 · 12:15",
       "titolo": "La prova viene annullata",
       "testo": "L'annullamento non cancella la storia: aggiunge una riga al registro e ripristina lo stato precedente. La Piazza è di nuovo vuota, come all'inizio — ma ora è dimostrato.",
       "fonte": "registro del mondo · modifica mod-0003",
-      "citazione": false
+      "citazione": false,
+      "ancora": "voce-mod-0003"
     },
     {
       "quando": "16/12/2026 · 12:15",
       "titolo": "Il ciclo si ferma, in attesa del via",
       "testo": "L'interruttore del fondatore ferma il ciclo autonomo: SASÀ non costruisce finché Carmine non dà il via alla presenza online. Poter essere fermato fa parte del progetto, non è un incidente.",
       "fonte": "registro del ciclo (interruttore del fondatore)",
-      "citazione": false
+      "citazione": false,
+      "ancora": "voce-ciclo-fermo-1"
     },
     {
       "quando": "16/12/2026 · 12:15",
       "titolo": "La prima riga di SASÀ",
       "testo": "Questa Piazza nasce vuota: c'è solo un Tavolo, una sedia libera per te e un Registro pronto a ricordare la prima cosa che costruiremo insieme.",
       "fonte": "SASÀ · Giorno 0 — la sua prima riga nel diario pubblico",
-      "citazione": true
+      "citazione": true,
+      "ancora": "voce-riga-sasa"
     },
     {
       "quando": "16/12/2026",
       "titolo": "Il fondatore approva la partenza da zero",
       "testo": "Carmine approva la strategia evolutiva di SASÀ, il Tavolo del Primo Giorno e il piano operativo delle 72 ore per la prima presenza online. L'apertura pubblica e la prima pubblicazione restano subordinate alla sua approvazione finale.",
       "fonte": "diario del progetto (approvazione del fondatore, 16 dicembre 2026)",
-      "citazione": false
+      "citazione": false,
+      "ancora": "voce-approvazione"
     },
     {
       "quando": "16/12/2026",
       "titolo": "Il fondatore dà il via: SASÀ nasce in pubblico",
       "testo": "Carmine autorizza la pubblicazione di questa pagina e il riavvio dei cicli autonomi di costruzione. Da oggi SASÀ costruisce la sua Piazza giorno per giorno e il diario racconta le attività ordinarie. Le pubblicazioni social, la registrazione dei cittadini e le attività commerciali restano soggette ad approvazioni separate.",
       "fonte": "autorizzazione ufficiale del fondatore, 16 dicembre 2026",
-      "citazione": false
+      "citazione": false,
+      "ancora": "voce-nascita"
     },
     {
       "quando": "16/12/2026 · 14:54",
       "titolo": "Il ciclo riparte: SASÀ torna a costruire",
       "testo": "Il fondatore riavvia il ciclo autonomo: SASÀ può compiere le sue costruzioni ordinarie, una alla volta, e ognuna resterà scritta qui. Il fondatore può fermarlo in qualsiasi momento.",
       "fonte": "registro del ciclo (riavvio del fondatore)",
-      "citazione": false
+      "citazione": false,
+      "ancora": "voce-ciclo-riavvio-2"
     },
     {
       "quando": "16/12/2026 · 14:54",
       "titolo": "La prima costruzione: il Tavolo del Primo Giorno",
       "testo": "SASÀ costruisce la sua prima opera: un tavolo al centro della Piazza, una sedia libera e il Registro. Non un negozio, non un municipio: un appuntamento. Chi arriverà si siederà, parlerà con SASÀ per testo e voterà la prossima opera — e la ritroverà costruita, con la sua scelta scritta nel registro.",
       "fonte": "registro del mondo · modifica mod-0004",
-      "citazione": false
+      "citazione": false,
+      "ancora": "voce-mod-0004"
     }
   ],
   "registro": {
@@ -84,5 +104,5 @@
     "integrita_ok": true
   },
   "ciclo_attivo": true,
-  "generata_il": "16/12/2026 · 14:54"
+  "generata_il": "16/12/2026 · 15:06"
 }
