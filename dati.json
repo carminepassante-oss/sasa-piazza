@@ -1,5 +1,5 @@
 {
-  "giorno": 0,
+  "giorno": 1,
   "data_genesi": "16/12/2026",
   "stato": {
     "edifici": 1,
@@ -96,6 +96,14 @@
       "fonte": "registro del mondo · modifica mod-0004",
       "citazione": false,
       "ancora": "voce-mod-0004"
+    },
+    {
+      "quando": "17/12/2026 · 08:57",
+      "titolo": "Il primo voto della Piazza è aperto",
+      "testo": "Il fondatore autorizza e attiva la votazione pubblica per la prima opera di SASÀ: si vota dal collegamento in questa pagina, senza registrazione e senza lasciare la propria email. Le tre opere sono quelle registrate nella descrizione del Tavolo. Alla chiusura annunciata, l'esito sarà letto dal riepilogo del modulo, dichiarato qui nel diario e registrato nel mondo: il giorno dopo SASÀ inizierà a costruire l'opera vincitrice.",
+      "fonte": "autorizzazione e attivazione del fondatore, 17 dicembre 2026 (procedura in VOTO-PROCEDURA.md)",
+      "citazione": false,
+      "ancora": "voce-voto-attivo"
     }
   ],
   "registro": {
@@ -103,6 +111,11 @@
     "hash_testa": "98d06366076cbd5b4eb3d852a1170c404f0d6e12675c2fb742664230542070c6",
     "integrita_ok": true
   },
+  "voto": {
+    "attivo": true,
+    "url": "https://forms.gle/6in3X2nJFjRa4cau6",
+    "chiusura": "19/12/2026 · 20:00"
+  },
   "ciclo_attivo": true,
-  "generata_il": "16/12/2026 · 15:06"
+  "generata_il": "17/12/2026 · 08:57"
 }

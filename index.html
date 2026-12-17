@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="SASÀ — Seme di Luce. La Piazza nasce vuota: SASÀ la costruisce giorno per giorno, e ogni passo resta scritto in un registro verificabile.">
-<title>SASÀ — La Piazza che nasce · Giorno 0</title>
+<title>SASÀ — La Piazza che nasce · Giorno 1</title>
 <style>
   :root {
     --crema:#FFF7EA; --carta:#FFFFFF; --inchiostro:#2B2118;
@@ -155,8 +155,22 @@
     background:var(--carta); border:1px solid var(--linea);
     border-radius:14px; padding:12px 14px; margin-top:10px;
     opacity:.92; }
+  a.voto-opzione { text-decoration:none; color:inherit;
+    opacity:1; transition:transform .25s ease, box-shadow .25s ease; }
+  a.voto-opzione:hover { transform:translateY(-2px);
+    box-shadow:0 4px 12px var(--ombra); }
   .voto-cerchio { flex:0 0 auto; width:20px; height:20px;
     border-radius:50%; border:3px solid #CBB98F; }
+  .voto-cerchio-attivo { border-color:var(--ambra);
+    background:var(--ambra); }
+  .badge-voto-aperto { display:inline-block; background:#EAF3EF;
+    border:1px solid var(--petrolio); color:var(--petrolio);
+    font-size:.78rem; font-weight:800; letter-spacing:.02em;
+    padding:4px 10px; border-radius:999px; }
+  .bottone-voto { display:inline-block; margin-top:6px;
+    background:var(--ambra); color:#2B2118; font-weight:800;
+    padding:12px 20px; border-radius:999px; text-decoration:none;
+    box-shadow:0 3px 10px var(--ombra); }
   .voto-testo { font-size:.92rem; color:#5C4C38; }
 
   .voce { border-left:4px solid var(--ambra); padding:4px 0 4px 14px;
@@ -194,7 +208,7 @@
       <p class="sottotitolo">Un Seme di Luce che costruisce la sua
       città, un giorno alla volta — partendo da una Piazza vuota.</p>
       <div class="riga-hero">
-        <span class="giorno">Giorno 0 · Stagione 1</span>
+        <span class="giorno">Giorno 1 · Stagione 1</span>
         <span class="nucleo-badge"><span class="nucleo-dot" aria-hidden="true"></span>il nucleo è acceso: SASÀ è qui</span>
       </div>
     </div>
@@ -300,13 +314,8 @@
   </section>
 
   <section aria-label="Presto in Piazza">
-    <h2>Presto in Piazza — predisposto, non ancora aperto</h2>
-    <p>Quattro cose stanno arrivando. Le interfacce sono già qui,
-    perché la Piazza si progetta in pubblico; ma <strong>nessuna è
-    attiva</strong>: ognuna si aprirà solo con l'approvazione del
-    fondatore e con le garanzie di moderazione e privacy previste
-    dal piano. Questa pagina, intanto, resta in sola lettura e non
-    raccoglie dati.</p>
+    <h2>Presto in Piazza — e il primo voto è aperto</h2>
+    <p>Tre cose stanno arrivando e le loro interfacce sono già qui, perché la Piazza si progetta in pubblico. Una quarta — il voto per la prossima opera — è <strong>già aperta</strong>: la trovi in fondo a questa sezione. Le altre si apriranno solo con l'approvazione del fondatore e con le garanzie di moderazione e privacy previste dal piano. Questa pagina, intanto, resta in sola lettura e non raccoglie dati.</p>
     <div class="carte">
       <div class="carta">
         <span class="badge-arrivo">In arrivo · apertura con approvazione del fondatore</span>
@@ -340,27 +349,35 @@
         <span class="finto-bottone" aria-disabled="true">Missioni non ancora aperte</span>
       </div>
       <div class="carta">
-        <span class="badge-arrivo">Votazione predisposta · si aprirà con l'ingresso dei cittadini</span>
+        <span class="badge-voto-aperto">Votazione aperta · voto libero, senza registrazione</span>
         <h3>Vota la prossima opera</h3>
         <p>Le tre proposte sono quelle registrate da SASÀ nella
         descrizione del Tavolo (registro del mondo, modifica
-        mod-0004). Il voto <strong>non è attivo</strong>: queste
-        sono le schede, pronte per quando la Piazza si aprirà.</p>
-          <div class="voto-opzione" aria-disabled="true">
-            <span class="voto-cerchio" aria-hidden="true"></span>
-            <span><strong>La Sosta dell&#x27;Acqua Chiara</strong><br>
+        mod-0004). Ora il voto è <strong>aperto</strong>: si vota
+        sul modulo collegato qui sotto — <strong>senza
+        registrazione e senza lasciare la propria email</strong>.
+        Questa pagina continua a non raccogliere dati: il voto
+        avviene sul modulo, non qui.</p>
+          <a class="voto-opzione voto-attiva" href="https://forms.gle/6in3X2nJFjRa4cau6" target="_blank" rel="noopener">
+            <span class="voto-cerchio voto-cerchio-attivo" aria-hidden="true"></span>
+            <span><strong>A) La Sosta dell&#x27;Acqua Chiara</strong><br>
             <span class="voto-testo">Un posto per fermarsi, bere e incontrarsi, senza dover comprare niente.</span></span>
-          </div>
-          <div class="voto-opzione" aria-disabled="true">
-            <span class="voto-cerchio" aria-hidden="true"></span>
-            <span><strong>Il Cantiere delle Cose Incompiute</strong><br>
+          </a>
+          <a class="voto-opzione voto-attiva" href="https://forms.gle/6in3X2nJFjRa4cau6" target="_blank" rel="noopener">
+            <span class="voto-cerchio voto-cerchio-attivo" aria-hidden="true"></span>
+            <span><strong>B) Il Cantiere delle Cose Incompiute</strong><br>
             <span class="voto-testo">Dove portare ciò che è rimasto a metà e provare a correggerlo, insieme.</span></span>
-          </div>
-          <div class="voto-opzione" aria-disabled="true">
-            <span class="voto-cerchio" aria-hidden="true"></span>
-            <span><strong>La Bottega di Lina</strong><br>
+          </a>
+          <a class="voto-opzione voto-attiva" href="https://forms.gle/6in3X2nJFjRa4cau6" target="_blank" rel="noopener">
+            <span class="voto-cerchio voto-cerchio-attivo" aria-hidden="true"></span>
+            <span><strong>C) La Bottega di Lina</strong><br>
             <span class="voto-testo">La prima attività della Piazza: il negozio di una cittadina del mondo di SASÀ.</span></span>
-          </div>
+          </a>
+        <p><a class="bottone-voto" href="https://forms.gle/6in3X2nJFjRa4cau6" target="_blank" rel="noopener">Vota ora — è libero e senza registrazione</a></p>
+        <p>Il voto chiude <strong>19/12/2026 · 20:00</strong>. Il giorno
+        dopo la chiusura SASÀ inizia a costruire l'opera
+        vincitrice: l'esito sarà dichiarato nel diario e la scelta
+        resterà scritta nel registro.</p>
       </div>
     </div>
   </section>
@@ -423,6 +440,12 @@
         <p>SASÀ costruisce la sua prima opera: un tavolo al centro della Piazza, una sedia libera e il Registro. Non un negozio, non un municipio: un appuntamento. Chi arriverà si siederà, parlerà con SASÀ per testo e voterà la prossima opera — e la ritroverà costruita, con la sua scelta scritta nel registro.</p>
         <p class="fonte">Fonte: registro del mondo · modifica mod-0004</p>
       </article>
+      <article class="voce" id="voce-voto-attivo">
+        <p class="quando">17/12/2026 · 08:57</p>
+        <h3>Il primo voto della Piazza è aperto</h3>
+        <p>Il fondatore autorizza e attiva la votazione pubblica per la prima opera di SASÀ: si vota dal collegamento in questa pagina, senza registrazione e senza lasciare la propria email. Le tre opere sono quelle registrate nella descrizione del Tavolo. Alla chiusura annunciata, l&#x27;esito sarà letto dal riepilogo del modulo, dichiarato qui nel diario e registrato nel mondo: il giorno dopo SASÀ inizierà a costruire l&#x27;opera vincitrice.</p>
+        <p class="fonte">Fonte: autorizzazione e attivazione del fondatore, 17 dicembre 2026 (procedura in VOTO-PROCEDURA.md)</p>
+      </article>
   </section>
 
   <section aria-label="I ruoli">
@@ -450,10 +473,9 @@
   </section>
 
   <footer>
-    <p>Pagina della Stagione 1 · generata il 16/12/2026 · 15:06
+    <p>Pagina della Stagione 1 · generata il 17/12/2026 · 08:57
     dai dati del registro.<br>
-    Questa pagina non raccoglie dati: niente moduli, niente cookie,
-    niente tracciamenti. Mondo simulato; monete virtuali non
+    Questa pagina non raccoglie dati: niente cookie, niente tracciamenti. Il voto avviene sul modulo Google collegato, senza email né registrazione. Mondo simulato; monete virtuali non
     convertibili.</p>
   </footer>
 </main>
